@@ -13,7 +13,7 @@ body {
   font-size: 18px;
   line-height: 1.6;
   background-color: #ffffff;
-  color: #222222;
+  color: #111827;
 }
 
 .sidebar {
@@ -24,13 +24,13 @@ body {
   height: 100vh;
   flex-shrink: 0;
   padding: 40px 15px;
-  background-color: #e3f4ef;
+  background-color: #f3f4f6;
 }
 
 .sidebar a {
   display: block;
   margin-bottom: 28px;
-  color: #0f5c5c;
+  color: #374151;
 }
 
 .content {
@@ -42,7 +42,7 @@ body {
 h1,
 h2,
 h3 {
-  color: #0f5c5c;
+  color: #374151;
 }
 
 h1 {
@@ -61,7 +61,7 @@ h3 {
 }
 
 a {
-  color: #0f5c5c;
+  color: #374151;
 }
 
 .hero {
@@ -97,7 +97,7 @@ a {
 
 .card {
   padding: 20px;
-  border: 1px solid #cccccc;
+  border: 1px solid #d1d5db;
   border-radius: 8px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
